@@ -1,8 +1,8 @@
-# 1. Introduction
+# Introduction
 
 This digital document serves as the communicator between the Project Leader (Triet) and the UI/UX Designer (Chi). This encompasses the materials required to create and design the interface
 
-# 2. Established Context
+# Established Context
 
 - **Objective**: Simplify and digitalise the blood donation and banking process
 - **Scope**: Create a system that meets industry standard, but not to the point of ready for deployment
@@ -11,13 +11,13 @@ This digital document serves as the communicator between the Project Leader (Tri
 	- Encourage blood donation
 	- Marketing/Advertising the application
 
-# 3. Use Case
+# Use Case
 
 Express how the application is supposed to be used in real life. Helps increase context
 
 ![Image](https://github.com/user-attachments/assets/6cafa9d9-7e4c-48e4-92cb-8dafbdcc34f5)
 
-# 4. User Flow
+# User Flow
 
 Express how the user will interact with the program, assists in wireframe and prototype. Requires the minimum diagram but not restricted to:
 
